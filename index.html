@@ -96,6 +96,13 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 .pc .sum{font-family:Unbounded,sans-serif;font-size:clamp(30px,3vw,40px);line-height:1}
 .pc .sum small{font-size:16px;font-family:Manrope,sans-serif;font-weight:600}
 .pc .note{color:var(--mute);font-size:15px}.pc.hot .note{color:#ffe1dd}
+.pc .sum s{font-size:.5em;opacity:.55;font-weight:600;margin-right:6px;text-decoration-thickness:2px}
+.promo{display:inline-block;margin-top:16px;background:var(--acc);color:#fff;font-weight:800;padding:8px 16px;border-radius:999px}
+.extra{margin-top:28px;background:var(--bg);border-radius:24px;padding:24px 28px}
+.xl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.xl b{display:block;font-family:Unbounded,sans-serif;font-size:22px;color:var(--acc)}
+.xl span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.xl{grid-template-columns:minmax(0,1fr)}}
 .pc ul{margin:0;padding-left:20px;display:grid;gap:6px}
 .pc .btn{margin-top:auto}.pc.hot .btn{background:#fff;color:var(--acc)}
 
@@ -187,26 +194,35 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
 
 <section class="band prices" id="prices"><div class="in">
   <h2>Цены</h2>
+  <p class="promo">Цены открытия — до 31 января 2027</p>
   <div class="pl">
     <div class="pc">
-      <h3>Стандарт</h3>
-      <div class="sum">5 000 <small>сом</small></div>
-      <ul><li>Выезд и съёмка: камера + дрон</li><li>Монтаж, подписи, музыка</li><li>Один круг правок</li><li>Готово за 3 дня</li></ul>
+      <h3>Ролик</h3>
+      <div class="sum"><s>6 000</s> 4 000 <small>сом</small></div>
+      <ul><li>Выезд и съёмка: камера + дрон</li><li>Монтаж, подписи комнат, музыка</li><li>Графика с площадью и локацией</li><li>Один круг правок</li><li>Готово за 3 дня</li></ul>
       <a class="btn ghost" href="#contact">Заказать</a>
     </div>
     <div class="pc hot">
-      <h3>Пакет на месяц</h3>
-      <div class="sum">18 000 <small>сом / 4 ролика</small></div>
-      <p class="note">4 500 сом за ролик вместо 5 000</p>
-      <ul><li>4 ролика Стандарт в течение месяца</li><li>Приоритетные дни съёмки</li><li>Единый стиль для агентства</li></ul>
+      <h3>Пакет: 4 ролика</h3>
+      <div class="sum"><s>16 000</s> 12 000 <small>сом</small></div>
+      <p class="note">3 000 сом за ролик</p>
+      <ul><li>4 ролика в течение месяца</li><li>Приоритетные дни съёмки</li><li>Единый стиль для вашего агентства</li></ul>
       <a class="btn" href="#contact">Взять пакет</a>
     </div>
     <div class="pc">
-      <h3>Премиум</h3>
-      <div class="sum">12 000 <small>сом</small></div>
-      <p class="note">Для объектов, которые надо продать громко</p>
-      <ul><li>Сценарий и озвучка</li><li>Моушн-графика: цена, площадь, карта</li><li>3D-вставки на дроне</li><li>Готово за 4 дня</li></ul>
+      <h3>Ролик с 3D и ИИ</h3>
+      <div class="sum">10 000 <small>сом</small></div>
+      <p class="note">Всё, что в обычном ролике, плюс:</p>
+      <ul><li>3D-надписи и контуры, привязанные к дому на дроне</li><li>Вставки, созданные нейросетью: ремонт, мебель, вид на закате</li><li>Сценарий и профессиональная озвучка</li><li>Анимированная карта с маршрутом до объекта</li><li>Готово за 5 дней</li></ul>
       <a class="btn ghost" href="#contact">Заказать</a>
+    </div>
+  </div>
+  <div class="extra">
+    <h3>Дополнительно</h3>
+    <div class="xl">
+      <div><b>+1 000</b><span>выезд за город, дальше 30 км</span></div>
+      <div><b>+1 000</b><span>10–15 фото объекта на той же съёмке</span></div>
+      <div><b>+1 000</b><span>тизер 15 секунд для сторис</span></div>
     </div>
   </div>
 </div></section>

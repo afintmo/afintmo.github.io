@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Тимур — видео недвижимости</title>
-<meta name="claude:search" content="Сайт-портфолио видеографа недвижимости: вертикальные Reels квартир, домов и участков, снятые камерой и дроном. Посетитель смотрит работы прямо на странице, видит автора на съёмке с дроном, цены и пишет в WhatsApp, Telegram или Instagram, чтобы заказать съёмку. Тёмные кадры в телефонах на белом фоне, крупные заголовки, красный акцент.">
+<meta name="claude:search" content="Сайт-портфолио видеографа недвижимости: вертикальные Reels квартир, домов и участков, снятые камерой и дроном. Посетитель смотрит работы прямо на странице, видит автора на съёмке с дроном, что входит в ролик с графикой, цены, SMM для агентств и пишет в WhatsApp, Telegram или Instagram, чтобы заказать съёмку. Тёмные кадры в телефонах на белом фоне, крупные заголовки, красный акцент.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -69,6 +69,28 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 .w:hover img{scale:1.03}.w img{transition:scale .4s}
 @media(prefers-reduced-motion:reduce){.w img{transition:none}html{scroll-behavior:auto}}
 
+/* features */
+.sub{color:var(--mute);font-size:clamp(16px,1.4vw,18px);margin-top:14px;max-width:40em}
+.fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:36px}
+@media(max-width:900px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.fg{grid-template-columns:minmax(0,1fr)}}
+.ft{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.ft img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block;background:#222}
+.ft b{display:block;font-size:18px;margin-bottom:4px}.ft span{color:var(--mute);font-size:15px}
+/* smm */
+.smm{background:var(--dark);color:#f3f1ee}.smm .sub{color:#a7a9ae}
+.smm-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.smm-price{display:grid;gap:14px;justify-items:start}
+.smm .sum{font-family:Unbounded,sans-serif;font-size:clamp(30px,3.4vw,44px);line-height:1}
+.smm .sum small{font-size:16px;font-family:Manrope,sans-serif;font-weight:600;color:#a7a9ae}
+.smm .sum s{font-size:.5em;opacity:.5;margin-right:6px}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.sg{grid-template-columns:minmax(0,1fr)}}
+.sg div{background:#1c1d21;border-radius:20px;padding:22px}
+.sg b{display:block;font-family:Unbounded,sans-serif;font-size:22px;color:var(--acc);margin-bottom:8px}
+.sg span{color:#cfd0d3;font-size:15px}
+.note-s{color:#a7a9ae;font-size:14px}
 /* about */
 .about .in{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
 .about video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;display:block;background:#222;box-shadow:0 30px 60px -24px rgba(0,0,0,.4)}
@@ -133,7 +155,7 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
 <body>
 <nav><div class="in">
   <a class="logo" href="#top"><i></i>Тимур</a>
-  <div class="links"><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#how">Как работаю</a><a href="#prices">Цены</a><a href="#contact">Контакты</a></div>
+  <div class="links"><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#how">Как работаю</a><a href="#prices">Цены</a><a href="#smm">SMM</a><a href="#contact">Контакты</a></div>
   <div class="order"><button class="btn" id="orderBtn" aria-expanded="false" aria-controls="orderMenu">Заказать</button>
   <div class="menu" id="orderMenu" hidden>
     <a class="mi" href="https://wa.me/996553434903?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A2%D0%B8%D0%BC%D1%83%D1%80%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.7 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.1-.2.3 0 .5.6 1.1 1.6 2 2.7 2.6.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.4 0 .7-.4 1.4-1.1 1.7-.8.3-1.9.3-3.5-.5-1.9-.9-3.5-2.7-4.2-4.3-.6-1.3-.4-2.5.1-3.1Z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+996 553 434 903</small></span></a>
@@ -169,6 +191,19 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
     <p>Нажмите на ролик, чтобы посмотреть со звуком. Всё снято и смонтировано мной для агентств и риэлторов.</p>
   </div>
   <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band" id="what"><div class="in">
+  <h2>Что получает риэлтор</h2>
+  <p class="sub">Не просто обход комнат под музыку. В каждый ролик закладываю графику, которая продаёт объект. Кадры ниже из моих работ.</p>
+  <div class="fg">
+    <figure class="ft"><img src="media/feat/streets.jpg" alt="Маршрут до объекта" loading="lazy"><figcaption><b>Маршрут до объекта</b><span>С дрона рисую улицы с названиями и ставлю точку на дом. Покупатель сразу понимает, где объект и как к нему подъехать.</span></figcaption></figure>
+    <figure class="ft"><img src="media/feat/plot.jpg" alt="Границы участка" loading="lazy"><figcaption><b>Границы участка</b><span>Обвожу участок контуром и пишу площадь прямо на земле. Видно, где заканчивается земля и сколько её.</span></figcaption></figure>
+    <figure class="ft"><img src="media/feat/facade.jpg" alt="3D-надписи на здании" loading="lazy"><figcaption><b>3D-надписи на здании</b><span>Название ЖК, площадь и цена стоят на фасаде и двигаются вместе с камерой, будто написаны на самом доме.</span></figcaption></figure>
+    <figure class="ft"><img src="media/feat/floor.jpg" alt="Площадь прямо в комнате" loading="lazy"><figcaption><b>Площадь прямо в комнате</b><span>Цифры ложатся на поверхности в интерьере. Зритель запоминает площадь, даже если смотрит без звука.</span></figcaption></figure>
+    <figure class="ft"><img src="media/feat/hero.jpg" alt="Риэлтор в кадре и цифры рядом" loading="lazy"><figcaption><b>Риэлтор в кадре и цифры рядом</b><span>Вы рассказываете об объекте, а ключевые цифры появляются рядом с вами. Лицо агентства и факты в одном кадре.</span></figcaption></figure>
+    <figure class="ft"><img src="media/feat/rooms.jpg" alt="Этажи и комнаты" loading="lazy"><figcaption><b>Этажи и комнаты</b><span>Подписываю этаж и каждую комнату. Покупатель не путается, где кухня, а где спальня.</span></figcaption></figure>
+  </div>
 </div></section>
 
 <section class="band about" id="about"><div class="in">
@@ -224,6 +259,22 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
       <div><b>+1 000</b><span>10–15 фото объекта на той же съёмке</span></div>
       <div><b>+1 000</b><span>тизер 15 секунд для сторис</span></div>
     </div>
+  </div>
+</div></section>
+
+<section class="band smm" id="smm"><div class="in">
+  <div class="smm-head">
+    <div>
+      <h2>SMM для агентств под ключ</h2>
+      <p class="sub">Беру на себя Instagram агентства целиком: съёмку, оформление и публикации. Вам остаётся продавать.</p>
+    </div>
+    <div class="smm-price"><div class="sum"><s>50 000</s> 30 000 <small>сом / месяц</small></div><span class="note-s">Цена открытия до 31 января 2027</span><a class="btn" href="#contact">Обсудить</a></div>
+  </div>
+  <div class="sg">
+    <div><b>12 Reels</b><span>Один выезд в неделю, снимаю 3 ролика: объекты, советы, жизнь агентства</span></div>
+    <div><b>4 карусели</b><span>Квартиры в листаемых постах: ваши фото или мои, оформленные в стиле агентства</span></div>
+    <div><b>Единый стиль</b><span>Оформление профиля: аватар, обложки, шрифты и цвета для всех публикаций</span></div>
+    <div><b>Тексты и план</b><span>Подписи, хэштеги и контент-план на месяц. Публикуем только после вашего согласования</span></div>
   </div>
 </div></section>
 

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тимур — видео недвижимости</title>
+<meta name="claude:search" content="Сайт-портфолио видеографа недвижимости: вертикальные Reels квартир, домов и участков, снятые камерой и дроном. Посетитель смотрит работы прямо на странице, видит автора на съёмке с дроном, цены и пишет в WhatsApp, Telegram или Instagram, чтобы заказать съёмку. Тёмные кадры в телефонах на белом фоне, крупные заголовки, красный акцент.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f11);--ink:light-dark(#111214,#f3f1ee);--mute:light-dark(#5b5d63,#a7a9ae);--line:light-dark(#e6e4e0,#26282c);--acc:#ff3b2f;--dark:#111214;--card:light-dark(#f4f2ef,#17181b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.05;margin:0;font-weight:800}
+h1{font-size:clamp(32px,4.2vw,52px);letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,44px)}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;align-items:center;gap:24px;padding:14px max(5vw,16px);max-width:none}
+.logo{font-family:Unbounded,sans-serif;font-weight:800;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:12px;height:12px;border-radius:50%;background:var(--acc)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-weight:600}
+nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--acc);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);margin-top:22px;max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:Unbounded,sans-serif;font-size:28px;line-height:1}
+.facts span{color:var(--mute);font-size:14px}
+.stage{position:relative;height:clamp(460px,62vw,680px)}
+.phone{position:absolute;aspect-ratio:9/19;border-radius:34px;background:#000;padding:8px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45),inset 0 0 0 1.5px #3a3b3f}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:27px;display:block;background:#222}
+.phone::after{content:"";position:absolute;top:16px;left:50%;translate:-50% 0;width:28%;height:18px;border-radius:12px;background:#000}
+.p1{height:92%;left:50%;top:4%;translate:-50% 0;z-index:3}
+.p2{height:76%;left:2%;top:14%;rotate:-7deg;z-index:2}
+.p3{height:76%;right:2%;top:14%;rotate:7deg;z-index:2}
+.tag{position:absolute;z-index:4;background:var(--bg);color:var(--ink);border-radius:14px;padding:10px 14px;font-weight:800;font-size:14px;box-shadow:0 10px 30px -10px rgba(0,0,0,.35)}
+.tag small{display:block;color:var(--mute);font-weight:600;font-size:13px}
+.t1{left:0;bottom:8%}.t2{right:0;bottom:8%}.t3{left:50%;bottom:-1%;translate:-50% 0;white-space:nowrap}
+@media(max-width:860px){.tag{max-width:47%;font-size:13px;padding:8px 10px;border-radius:12px}.tag small{font-size:12px}.t1{bottom:auto;top:2%}.t2{bottom:2%}.t3{left:auto;right:0;top:2%;bottom:auto;translate:none;white-space:normal}}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.stage{height:min(130vw,560px)}}
+
+/* works */
+.works{background:var(--dark);color:#f3f1ee}
+.works .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.works .head p{color:#a7a9ae;max-width:30em}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,22px)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.w{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#222;cursor:pointer;border:0;padding:0;color:#fff;text-align:left;font:inherit}
+.w img,.w video{width:100%;height:100%;object-fit:cover;display:block}
+.w .cap{position:absolute;inset:auto 0 0 0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+.w .cap b{display:block;font-size:15px;line-height:1.25}
+.w .cap span{font-size:13px;color:#cfcfd2}
+.w .play{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.w .play::before{content:"";border-left:13px solid #fff;border-block:8px solid transparent;margin-left:4px}
+.w.on .play,.w.on .cap{display:none}
+.w:hover img{scale:1.03}.w img{transition:scale .4s}
+@media(prefers-reduced-motion:reduce){.w img{transition:none}html{scroll-behavior:auto}}
+
+/* about */
+.about .in{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.about video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;display:block;background:#222;box-shadow:0 30px 60px -24px rgba(0,0,0,.4)}
+.about p{font-size:clamp(17px,1.5vw,19px);margin-top:20px;max-width:36em}
+.about p+p{margin-top:14px;color:var(--mute)}
+@media(max-width:760px){.about .in{grid-template-columns:minmax(0,1fr)}.about video{max-width:340px;margin-inline:auto}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px;counter-reset:s}
+.st{border-top:3px solid var(--ink);padding-top:16px}
+.st:first-child{border-color:var(--acc)}
+.st h3{font-size:18px;margin-bottom:8px}
+.st p{color:var(--mute);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.what{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.what span{background:var(--card);border-radius:999px;padding:10px 18px;font-weight:600}
+
+/* prices */
+.prices{background:var(--card)}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,22px);margin-top:40px;align-items:stretch}
+@media(max-width:900px){.pl{grid-template-columns:minmax(0,1fr)}}
+.pc{background:var(--bg);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.pc.hot{background:var(--acc);color:#fff}
+.pc .sum{font-family:Unbounded,sans-serif;font-size:clamp(30px,3vw,40px);line-height:1}
+.pc .sum small{font-size:16px;font-family:Manrope,sans-serif;font-weight:600}
+.pc .note{color:var(--mute);font-size:15px}.pc.hot .note{color:#ffe1dd}
+.pc ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.pc .btn{margin-top:auto}.pc.hot .btn{background:#fff;color:var(--acc)}
+
+/* clients + contact */
+.cl{display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,72px);align-items:center;margin-top:28px}
+.cl b{font-family:Unbounded,sans-serif;font-size:clamp(20px,2.4vw,30px);color:var(--mute)}
+.contact{background:var(--acc);color:#fff}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact p{font-size:18px;margin-top:16px;color:#ffe1dd}
+.contact .btn{background:#fff;color:var(--acc);font-size:18px;min-height:56px}
+.contact .ways{display:grid;gap:12px;justify-items:start}
+@media(max-width:760px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+.ic{width:24px;height:24px;flex:none}
+.cb{display:flex;align-items:center;gap:14px;width:100%;max-width:380px;min-height:64px;padding:10px 20px;border-radius:18px;background:#fff;color:#111214;text-decoration:none;--bgi:#fff}
+.cb b{display:block;font-size:17px;line-height:1.2}.cb small{color:#5b5d63;font-size:14px}
+.cb .ic{width:30px;height:30px;color:var(--acc)}
+.cb:hover{transform:translateY(-2px)}.cb{transition:transform .15s}
+.order{position:relative;margin-left:0}
+.menu{position:absolute;right:0;top:calc(100% + 10px);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:8px;min-width:250px;box-shadow:0 20px 50px -20px rgba(0,0,0,.4);display:grid;gap:4px;--bgi:var(--bg)}
+.menu[hidden]{display:none}
+.mi{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;text-decoration:none;min-height:48px}
+.mi:hover{background:var(--card)}.mi .ic{color:var(--acc)}.mi b{display:block;font-size:15px}.mi small{color:var(--mute);font-size:13px}
+@media(prefers-reduced-motion:reduce){.cb{transition:none}}
+@media(max-width:760px){.order{margin-left:auto}}
+footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a class="logo" href="#top"><i></i>Тимур</a>
+  <div class="links"><a href="#works">Работы</a><a href="#about">Обо мне</a><a href="#how">Как работаю</a><a href="#prices">Цены</a><a href="#contact">Контакты</a></div>
+  <div class="order"><button class="btn" id="orderBtn" aria-expanded="false" aria-controls="orderMenu">Заказать</button>
+  <div class="menu" id="orderMenu" hidden>
+    <a class="mi" href="https://wa.me/996553434903?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A2%D0%B8%D0%BC%D1%83%D1%80%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.7 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.1-.2.3 0 .5.6 1.1 1.6 2 2.7 2.6.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.4 0 .7-.4 1.4-1.1 1.7-.8.3-1.9.3-3.5-.5-1.9-.9-3.5-2.7-4.2-4.3-.6-1.3-.4-2.5.1-3.1Z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+996 553 434 903</small></span></a>
+    <a class="mi" href="https://t.me/tudnofich" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-.9.4-.9 1.6 0 1.9l4.6 1.5 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.4c.6.4 1.5.1 1.7-.7l3.1-14.9c.2-1-.7-1.8-1.6-1.4Z" fill="currentColor"/><path d="m8.3 14 9.4-6.9-7.3 8.2" fill="none" stroke="var(--bgi,#fff)" stroke-width="1.4" stroke-linejoin="round"/></svg><span><b>Telegram</b><small>@tudnofich</small></span></a>
+    <a class="mi" href="https://instagram.com/tudkty" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span><b>Instagram</b><small>@tudkty</small></span></a>
+  </div></div>
+</div></nav>
+
+<header class="band hero" id="top"><div class="in">
+  <div>
+    <h1>Reels для недвижимости, которые досматривают до конца</h1>
+    <p class="lead">Снимаю квартиры, дома, участки и коммерцию в Бишкеке и по Кыргызстану: камера и дрон, графика с ценой и локацией, монтаж под Instagram.</p>
+    <div class="cta"><a class="btn" href="#contact">Обсудить съёмку</a><a class="btn ghost" href="#works">Смотреть работы</a></div>
+    <div class="facts">
+      <div><b>2 дня</b><span>от съёмки до готового ролика</span></div>
+      <div><b>4K + дрон</b><span>снаружи и внутри</span></div>
+      <div><b>9:16</b><span>под Reels, TikTok, Shorts</span></div>
+    </div>
+  </div>
+  <div class="stage" aria-label="Примеры роликов">
+    <div class="phone p2"><video src="media/asman-central-park.mp4" poster="media/asman-central-park.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+    <div class="phone p3"><video src="media/ndv-arashan.mp4" poster="media/ndv-arashan.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+    <div class="phone p1"><video src="media/chayka.mp4" poster="media/chayka.jpg" muted loop playsinline autoplay preload="auto"></video></div>
+    <div class="tag t1">ЖК Central Park<small>для Asman City</small></div>
+    <div class="tag t2">Загородный дом, Арашан<small>для NDV</small></div>
+    <div class="tag t3">Дуплекс в Chayka Resort<small>для NDV</small></div>
+  </div>
+</div></header>
+
+<section class="band works" id="works"><div class="in">
+  <div class="head">
+    <h2>Работы</h2>
+    <p>Нажмите на ролик, чтобы посмотреть со звуком. Всё снято и смонтировано мной для агентств и риэлторов.</p>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band about" id="about"><div class="in">
+  <video src="media/about.mp4" poster="media/about.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Тимур на съёмке с дроном и камерой"></video>
+  <div>
+    <h2>Привет, я Тимур</h2>
+    <p>Снимаю сам, от начала до конца: выезжаю на объект с камерой и дроном, пишу текст, монтирую и сдаю готовый ролик. Ремеслу учился в продакшне, теперь работаю напрямую с агентствами и риэлторами.</p>
+    <p>С агентством NDV работаем около года, ролики для них выходят каждый месяц. Снимаю в городе, в горах и у Иссык-Куля — везде, где нужен ваш объект.</p>
+  </div>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+  <h2>Как я работаю</h2>
+  <div class="steps">
+    <div class="st"><h3>Заявка</h3><p>Пишете адрес объекта и удобный день. Обсуждаем, что важно показать.</p></div>
+    <div class="st"><h3>Съёмка</h3><p>1–1,5 часа на объекте: интерьер на камеру, снаружи и локация с дрона.</p></div>
+    <div class="st"><h3>Текст</h3><p>Пишу текст для озвучки, записываем голос риэлтора на месте.</p></div>
+    <div class="st"><h3>Монтаж</h3><p>Динамичный монтаж, графика с площадью, ценой и картой, музыка.</p></div>
+    <div class="st"><h3>Готово</h3><p>Ролик в Telegram или на Google Диск за 2 дня. Мелкие правки бесплатно.</p></div>
+  </div>
+  <div class="what"><span>Подписи комнат</span><span>Локация на карте с улицами</span><span>3D-текст на фасаде</span><span>Облёт объекта</span><span>Логотип и контакты агентства</span><span>Озвучка</span></div>
+</div></section>
+
+<section class="band prices" id="prices"><div class="in">
+  <h2>Цены</h2>
+  <div class="pl">
+    <div class="pc">
+      <h3>Стандарт</h3>
+      <div class="sum">5 000 <small>сом</small></div>
+      <ul><li>Выезд и съёмка: камера + дрон</li><li>Монтаж, подписи, музыка</li><li>Один круг правок</li><li>Готово за 2 дня</li></ul>
+      <a class="btn ghost" href="#contact">Заказать</a>
+    </div>
+    <div class="pc hot">
+      <h3>Пакет на месяц</h3>
+      <div class="sum">18 000 <small>сом / 4 ролика</small></div>
+      <p class="note">4 500 сом за ролик вместо 5 000</p>
+      <ul><li>4 ролика Стандарт в течение месяца</li><li>Приоритетные дни съёмки</li><li>Единый стиль для агентства</li></ul>
+      <a class="btn" href="#contact">Взять пакет</a>
+    </div>
+    <div class="pc">
+      <h3>Премиум</h3>
+      <div class="sum">12 000 <small>сом</small></div>
+      <p class="note">Для объектов, которые надо продать громко</p>
+      <ul><li>Сценарий и озвучка</li><li>Моушн-графика: цена, площадь, карта</li><li>3D-вставки на дроне</li><li>Готово за 4 дня</li></ul>
+      <a class="btn ghost" href="#contact">Заказать</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Работал с</h2>
+  <div class="cl"><b>Asman City</b><b>NDV</b><b>Diamond Resort</b><b>Частные риэлторы</b></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="in">
+  <div>
+    <h2>Есть объект на продаже?</h2>
+    <p>Напишите, где удобнее: адрес и тип объекта. Отвечу в течение дня и предложу дату съёмки.</p>
+  </div>
+  <div class="ways">
+    <a class="cb" href="https://wa.me/996553434903?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%A2%D0%B8%D0%BC%D1%83%D1%80%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%81%D1%8A%D1%91%D0%BC%D0%BA%D1%83%20%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%B0." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.7 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.6l-.6.7c-.1.1-.2.3 0 .5.6 1.1 1.6 2 2.7 2.6.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.4.4 0 .7-.4 1.4-1.1 1.7-.8.3-1.9.3-3.5-.5-1.9-.9-3.5-2.7-4.2-4.3-.6-1.3-.4-2.5.1-3.1Z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+996 553 434 903</small></span></a>
+    <a class="cb" href="https://t.me/tudnofich" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-.9.4-.9 1.6 0 1.9l4.6 1.5 1.8 5.5c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.4c.6.4 1.5.1 1.7-.7l3.1-14.9c.2-1-.7-1.8-1.6-1.4Z" fill="currentColor"/><path d="m8.3 14 9.4-6.9-7.3 8.2" fill="none" stroke="var(--bgi,#fff)" stroke-width="1.4" stroke-linejoin="round"/></svg><span><b>Telegram</b><small>@tudnofich</small></span></a>
+    <a class="cb" href="https://instagram.com/tudkty" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span><b>Instagram</b><small>@tudkty</small></span></a>
+  </div>
+</div></section>
+
+<footer><span>© 2026 Тимур · видеосъёмка недвижимости</span><span>Бишкек, Кыргызстан</span></footer>
+
+<script>
+{
+  const works = [
+    ["asman-central-park", "Квартира в ЖК Central Park", "Asman City"],
+    ["asman-city", "Квартира с дизайнерским ремонтом", "Asman City"],
+    ["ndv-arashan", "Дом 207 м², Арашан", "NDV"],
+    ["diamond-resort", "Участки у Иссык-Куля", "Diamond Resort"],
+    ["ndv-french", "Студия во французском квартале", "NDV"],
+    ["asman-dom", "Премиальный дом", "Asman City"],
+    ["ndv-art-city", "2-комнатная, ЖК Art City", "NDV"],
+    ["ndv-shevchenko", "3-комнатная квартира", "NDV"]
+  ];
+  const grid = document.getElementById("grid");
+  grid.innerHTML = works.map(([id, t, c]) =>
+    `<button class="w" data-id="${id}" aria-label="Смотреть: ${t}"><img src="media/${id}.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap"><b>${t}</b><span>${c}</span></span></button>`).join("");
+  grid.addEventListener("click", e => {
+    const b = e.target.closest(".w");
+    if (!b) return;
+    grid.querySelectorAll(".w.on video").forEach(v => v.pause());
+    const d = document.createElement("div"); d.className = "w on";
+    const v = document.createElement("video");
+    v.src = `media/${b.dataset.id}.mp4`; v.controls = true; v.playsInline = true; v.autoplay = true;
+    d.append(v); b.replaceWith(d);
+    v.play().catch(() => {});
+  });
+  const ob = document.getElementById("orderBtn"), om = document.getElementById("orderMenu");
+  const setMenu = open => { om.hidden = !open; ob.setAttribute("aria-expanded", open); };
+  ob.addEventListener("click", e => { e.stopPropagation(); setMenu(om.hidden); });
+  document.addEventListener("click", e => { if (!om.contains(e.target)) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+    document.querySelectorAll(".stage video").forEach(v => { v.removeAttribute("autoplay"); v.pause(); });
+}
+</script>
+</body>
+</html>

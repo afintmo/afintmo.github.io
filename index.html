@@ -91,6 +91,20 @@ nav .links a{text-decoration:none;color:var(--mute)}nav .links a:hover{color:var
 .sg b{display:block;font-family:Unbounded,sans-serif;font-size:22px;color:var(--acc);margin-bottom:8px}
 .sg span{color:#cfd0d3;font-size:15px}
 .note-s{color:#a7a9ae;font-size:14px}
+.flow{margin-top:44px;display:grid;gap:20px}
+.flow h3{font-family:Unbounded,sans-serif;font-size:22px;margin-top:8px}
+.fl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.fl{grid-template-columns:minmax(0,1fr)}}
+.fl div{display:flex;gap:14px;align-items:flex-start;background:#1c1d21;border-radius:20px;padding:20px}
+.fl b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--acc);display:grid;place-items:center;font-family:Unbounded,sans-serif}
+.fl span{color:#cfd0d3;font-size:15px}
+.cr-wrap{position:relative}
+.cr{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.cr img{flex:none;width:min(320px,78vw);aspect-ratio:4/5;object-fit:cover;border-radius:18px;scroll-snap-align:start}
+.cr:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.cr-b{position:absolute;top:calc(50% - 27px);z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+#crPrev{left:-6px}#crNext{right:-6px}
+@media(max-width:600px){.cr-b{display:none}}
 /* about */
 .about .in{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
 .about video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px;display:block;background:#222;box-shadow:0 30px 60px -24px rgba(0,0,0,.4)}
@@ -276,6 +290,25 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
     <div><b>Единый стиль</b><span>Оформление профиля: аватар, обложки, шрифты и цвета для всех публикаций</span></div>
     <div><b>Тексты и план</b><span>Подписи, хэштеги и контент-план на месяц. Публикуем только после вашего согласования</span></div>
   </div>
+  <div class="flow">
+    <h3>Как делаем карусели</h3>
+    <div class="fl">
+      <div><b>1</b><span>Агентство присылает фото объекта и пару строк: цена, площадь, адрес. Или фотографирую сам на выезде.</span></div>
+      <div><b>2</b><span>Собираю карусель в стиле агентства: обложка, комнаты, детали и призыв записаться на просмотр.</span></div>
+      <div><b>3</b><span>Вы согласуете в Telegram одной кнопкой, и пост выходит по плану.</span></div>
+    </div>
+    <h3>Пример карусели</h3>
+    <div class="cr-wrap"><button class="cr-b" id="crPrev" aria-label="Предыдущий слайд">‹</button>
+    <div class="cr" id="cr" tabindex="0">
+      <img src="media/carousel/1.jpg" alt="Слайд 1: Обложка: дуплекс в Chayka Resort, 140 м²" loading="lazy">
+      <img src="media/carousel/2.jpg" alt="Слайд 2: Гостиная" loading="lazy">
+      <img src="media/carousel/3.jpg" alt="Слайд 3: Кухня" loading="lazy">
+      <img src="media/carousel/4.jpg" alt="Слайд 4: Спальни" loading="lazy">
+      <img src="media/carousel/5.jpg" alt="Слайд 5: Санузлы" loading="lazy">
+      <img src="media/carousel/6.jpg" alt="Слайд 6: Запись на просмотр" loading="lazy">
+    </div><button class="cr-b" id="crNext" aria-label="Следующий слайд">›</button></div>
+    <p class="note-s">Пример на кадрах дуплекса в Chayka Resort. Название агентства, цвета и шрифты меняются под ваш бренд.</p>
+  </div>
 </div></section>
 
 <section class="band"><div class="in">
@@ -327,6 +360,11 @@ footer{padding:24px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
   ob.addEventListener("click", e => { e.stopPropagation(); setMenu(om.hidden); });
   document.addEventListener("click", e => { if (!om.contains(e.target)) setMenu(false); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  const cr=document.getElementById("cr");
+  const crStep=d=>cr.scrollBy({left:d*(cr.querySelector("img").clientWidth+14),behavior:"smooth"});
+  document.getElementById("crPrev").addEventListener("click",()=>crStep(-1));
+  document.getElementById("crNext").addEventListener("click",()=>crStep(1));
+  cr.addEventListener("keydown",e=>{if(e.key==="ArrowRight")crStep(1);if(e.key==="ArrowLeft")crStep(-1);});
   if (matchMedia("(prefers-reduced-motion: reduce)").matches)
     document.querySelectorAll(".stage video").forEach(v => { v.removeAttribute("autoplay"); v.pause(); });
 }
